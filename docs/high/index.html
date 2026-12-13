@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>高年級第一人稱互動教室</title><link rel="stylesheet" href="room.css?v=20261211-three-rounds">
+<link rel="stylesheet" href="dialogue-history.css?v=20261211-context">
+<link rel="stylesheet" href="textbook-viewer.css?v=20261214-grade5-textbook">
+<canvas aria-label="教室，拖曳可轉頭" tabindex="0"></canvas>
+<header><strong>CK　高年級數學教室</strong><span id="progress">五、六年級數學</span><button id="reset" hidden>回到入口</button></header>
+<section id="lesson-board" class="board" aria-label="黑板上的本課內容" hidden></section>
+<div id="people"></div><div id="speech" role="status" hidden></div>
+<main id="panel" aria-live="polite"></main>
+<button id="course-info-button" aria-haspopup="dialog" hidden>學習目標與內容</button>
+<dialog id="course-info" aria-labelledby="course-info-title">
+<div id="course-info-content"></div>
+<button id="close-course-info" type="button">回到教室</button>
+</dialog>
+<div id="stick" hidden aria-label="移動搖桿"><i></i></div>
+<aside id="help"></aside>
+<script src="model.js"></script><script src="lessons.js?v=20261211-tw-wording"></script><script src="curriculum.js?v=20261209-hanlin-history"></script><script src="room.js"></script><script src="dialogue-history.js?v=20261214-grade5-textbook"></script><script src="math-dialogues.js?v=20261214-grade5-textbook"></script><script src="round-plan.js?v=20261211-three-rounds"></script><script src="textbook-viewer.js?v=20261214-grade5-textbook"></script><script src="flow.js?v=20261214-grade5-textbook"></script></html>

@@ -1,0 +1,20 @@
+#textbook-viewer-button{position:fixed;left:14px;bottom:68px;z-index:2;min-height:44px;background:#fff9e9;box-shadow:0 2px 12px #16372e33}
+body:has(#stick:not([hidden])) #textbook-viewer-button{bottom:154px}
+#textbook-viewer{width:min(1200px,96vw);height:90dvh;max-height:94dvh;padding:20px;border:1px solid #a2b6a5;border-radius:16px;background:#fffcf1;color:#173f38;box-shadow:0 12px 50px #142c2855;overflow:hidden}
+#textbook-viewer[open]{display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:12px}
+#textbook-viewer::backdrop{background:#142c2870}
+.textbook-viewer-heading,.textbook-viewer-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.textbook-viewer-heading{justify-content:space-between}
+.textbook-viewer-heading h1{margin:0;font:700 1.4rem/1.5 "Microsoft JhengHei",sans-serif}
+.textbook-viewer-heading button{background:#205447;color:white}
+.textbook-viewer-tools button:disabled{opacity:.5;cursor:default}
+.textbook-viewer-viewport{min-height:0;overflow:auto;background:#e6ede5;border:1px solid #c1d1bd;border-radius:10px;padding:12px;overscroll-behavior:contain}
+.textbook-viewer-viewport:focus-visible{outline:3px solid #e9ad4b}
+.textbook-viewer-spread{display:flex;flex-direction:row-reverse;align-items:flex-start;gap:12px;width:100%}
+.textbook-viewer-spread figure{flex:1 1 0;min-width:0;margin:0;background:white;box-shadow:0 2px 8px #16372e22}
+.textbook-viewer-spread.single-page figure{flex:0 0 calc((100% - 12px)/2)}
+.textbook-viewer-spread img{display:block;width:100%;height:auto}
+.textbook-viewer-spread figcaption{text-align:center;padding:6px;color:#173f38;font-size:.85rem}
+#textbook-viewer>.note{margin:0}
+@media(max-width:650px){#textbook-viewer{padding:12px}.textbook-viewer-heading h1{font-size:1.1rem}.textbook-viewer-tools{gap:6px}.textbook-viewer-tools button{padding:6px 9px}.textbook-viewer-viewport{padding:6px}.textbook-viewer-spread{gap:6px}}
+@media(max-width:650px){.textbook-viewer-spread.single-page figure{flex-basis:calc((100% - 6px)/2)}}
