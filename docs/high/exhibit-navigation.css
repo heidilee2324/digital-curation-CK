@@ -1,0 +1,37 @@
+/* Shared exhibition navigation; keep lesson reset separate from leaving the classroom. */
+header {
+  z-index: 5;
+  flex-wrap: wrap;
+}
+header strong { flex: 1 1 auto; }
+#progress { margin-left: 0; }
+.ck-return-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 40px;
+  padding: 7px 12px;
+  border: 1px solid #9cb0a2;
+  border-radius: 10px;
+  background: #fffdf3;
+  color: #174139;
+  font: inherit;
+  text-decoration: none;
+}
+.ck-return-link:hover { background: #f3e8c9; }
+.ck-return-link:focus-visible {
+  outline: 3px solid #e9ad4b;
+  outline-offset: 2px;
+}
+@media (max-width: 650px) {
+  header { gap: 6px 8px; }
+  header strong { flex-basis: calc(100% - 130px); }
+  #progress { order: 2; flex: 1 1 auto; }
+  #reset { order: 3; }
+  .ck-return-link {
+    min-height: 36px;
+    padding: 6px 10px;
+    font-size: .78rem;
+  }
+}
