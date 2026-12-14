@@ -8,6 +8,8 @@
 | 中年級 | 三、四年級自然 | `middle/` |
 | 高年級 | 五、六年級數學 | `high/` |
 
+公開教室：[低年級國語](https://heidilee2324.github.io/digital-curation-CK/early/)、[中年級自然](https://heidilee2324.github.io/digital-curation-CK/middle/)、[高年級數學](https://heidilee2324.github.io/digital-curation-CK/high/)。
+
 ## 開啟與部署
 
 這是純靜態網站，不需要安裝套件或設定API金鑰。GitHub Pages設定為由 `main` 分支的 `/docs` 發布。三間教室分別以 `/<儲存庫名稱>/early/`、`middle/`、`high/` 開啟。沒有另製作入口頁，請使用各教室的直接網址。
